@@ -7,5 +7,6 @@
 checks:
   - configlet / configlet
   - i18n / completeness
+  - test-runner / test-runner
   - All checks passing
   - Validate required checks
